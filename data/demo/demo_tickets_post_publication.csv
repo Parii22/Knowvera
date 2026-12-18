@@ -1,0 +1,11 @@
+ticket_id,subject,category,created_at,status,priority
+DEMO-POST-001,Webhook endpoint returning 429 API rate limit errors,API,2026-11-18T09:00:00Z,open,medium
+DEMO-POST-002,Webhook 429 rate limit retry header question,API,2026-11-24T11:00:00Z,open,medium
+DEMO-POST-003,How do I download VAT tax invoice PDF,Billing,2026-11-17T10:00:00Z,open,medium
+DEMO-POST-004,Need VAT invoice PDF download for quarterly tax receipt,Billing,2026-11-19T10:00:00Z,open,medium
+DEMO-POST-005,Mobile iOS app crashing when opening push notification,Mobile,2026-11-20T14:00:00Z,open,medium
+DEMO-POST-006,Android mobile app freezes after push notification tap,Mobile,2026-11-22T15:00:00Z,open,medium
+DEMO-POST-007,Password reset link expired before opening email,Authentication,2026-11-25T10:00:00Z,open,medium
+DEMO-POST-008,Change workspace admin role permissions for member,Workspace,2026-11-28T12:00:00Z,open,medium
+DEMO-POST-009,Export CSV analytics report with custom date filters,Reporting,2026-12-01T10:00:00Z,open,medium
+DEMO-POST-010,SAML SSO login failing after cert update,Security,2026-12-03T16:00:00Z,open,medium

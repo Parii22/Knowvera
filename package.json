@@ -1,0 +1,16 @@
+{
+  "name": "knowledge-gap-detector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-Powered Knowledge Base Gap Detector (Case Study 179)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test:backend": "npm --prefix backend test",
+    "test:frontend": "npm --prefix frontend test",
+    "test": "npm run test:backend && npm run test:frontend",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed:demo": "node scripts/seed-demo.mjs"
+  }
+}

@@ -1,0 +1,111 @@
+ticket_id,subject,category,created_at,status,priority
+DEMO-2FA-001,Cannot log in because 2FA authenticator code is rejected,Authentication,2026-10-15T11:00:00.000Z,open,medium
+DEMO-2FA-002,Locked out after losing two-factor verification backup code,Authentication,2026-10-16T12:00:00.000Z,open,medium
+DEMO-2FA-003,How do I reset 2FA authenticator on new phone,Authentication,2026-10-17T13:00:00.000Z,closed,medium
+DEMO-2FA-004,Two-factor TOTP verification code expired too fast,Authentication,2026-10-18T14:00:00.000Z,open,medium
+DEMO-2FA-005,Cannot log in because 2FA authenticator code is rejected,Authentication,2026-10-19T15:00:00.000Z,open,medium
+DEMO-2FA-006,Locked out after losing two-factor verification backup code,Authentication,2026-10-20T16:00:00.000Z,closed,medium
+DEMO-2FA-007,How do I reset 2FA authenticator on new phone,Authentication,2026-10-21T17:00:00.000Z,open,medium
+DEMO-2FA-008,Two-factor TOTP verification code expired too fast,Authentication,2026-10-22T18:00:00.000Z,open,medium
+DEMO-2FA-009,Cannot log in because 2FA authenticator code is rejected,Authentication,2026-10-23T19:00:00.000Z,closed,medium
+DEMO-2FA-010,Locked out after losing two-factor verification backup code,Authentication,2026-10-24T10:00:00.000Z,open,medium
+DEMO-2FA-011,How do I reset 2FA authenticator on new phone,Authentication,2026-10-25T11:00:00.000Z,open,medium
+DEMO-2FA-012,Two-factor TOTP verification code expired too fast,Authentication,2026-10-26T12:00:00.000Z,closed,medium
+DEMO-2FA-013,Cannot log in because 2FA authenticator code is rejected,Authentication,2026-10-27T13:00:00.000Z,open,medium
+DEMO-2FA-014,Locked out after losing two-factor verification backup code,Authentication,2026-10-28T14:00:00.000Z,open,medium
+DEMO-PWD-001,Password reset link expired before I could open email,Authentication,2026-10-29T11:00:00.000Z,open,medium
+DEMO-PWD-002,Forgot account password and cannot sign in,Authentication,2026-10-30T12:00:00.000Z,open,medium
+DEMO-PWD-003,Reset password email not arriving for login credentials,Authentication,2026-10-31T13:00:00.000Z,closed,medium
+DEMO-PWD-004,Password reset link expired before I could open email,Authentication,2026-11-01T14:00:00.000Z,open,medium
+DEMO-PWD-005,Forgot account password and cannot sign in,Authentication,2026-11-02T15:00:00.000Z,open,medium
+DEMO-PWD-006,Reset password email not arriving for login credentials,Authentication,2026-11-03T16:00:00.000Z,closed,medium
+DEMO-PWD-007,Password reset link expired before I could open email,Authentication,2026-11-04T17:00:00.000Z,open,medium
+DEMO-PWD-008,Forgot account password and cannot sign in,Authentication,2026-11-05T18:00:00.000Z,open,medium
+DEMO-PWD-009,Reset password email not arriving for login credentials,Authentication,2026-11-06T19:00:00.000Z,closed,medium
+DEMO-PWD-010,Password reset link expired before I could open email,Authentication,2026-11-07T10:00:00.000Z,open,medium
+DEMO-PWD-011,Forgot account password and cannot sign in,Authentication,2026-11-08T11:00:00.000Z,open,medium
+DEMO-PWD-012,Reset password email not arriving for login credentials,Authentication,2026-11-09T12:00:00.000Z,closed,medium
+DEMO-VAT-001,How do I download VAT tax invoice PDF with company EIN,Billing,2026-11-10T11:00:00.000Z,open,medium
+DEMO-VAT-002,Need VAT invoice PDF download for quarterly tax receipt,Billing,2026-11-11T12:00:00.000Z,open,medium
+DEMO-VAT-003,Adding EU VAT number to monthly billing invoice PDF,Billing,2026-10-15T13:00:00.000Z,closed,medium
+DEMO-VAT-004,Where to download tax statement receipt with business address,Billing,2026-10-16T14:00:00.000Z,open,medium
+DEMO-VAT-005,How do I download VAT tax invoice PDF with company EIN,Billing,2026-10-17T15:00:00.000Z,open,medium
+DEMO-VAT-006,Need VAT invoice PDF download for quarterly tax receipt,Billing,2026-10-18T16:00:00.000Z,closed,medium
+DEMO-VAT-007,Adding EU VAT number to monthly billing invoice PDF,Billing,2026-10-19T17:00:00.000Z,open,medium
+DEMO-VAT-008,Where to download tax statement receipt with business address,Billing,2026-10-20T18:00:00.000Z,open,medium
+DEMO-VAT-009,How do I download VAT tax invoice PDF with company EIN,Billing,2026-10-21T19:00:00.000Z,closed,medium
+DEMO-VAT-010,Need VAT invoice PDF download for quarterly tax receipt,Billing,2026-10-22T10:00:00.000Z,open,medium
+DEMO-VAT-011,Adding EU VAT number to monthly billing invoice PDF,Billing,2026-10-23T11:00:00.000Z,open,medium
+DEMO-VAT-012,Where to download tax statement receipt with business address,Billing,2026-10-24T12:00:00.000Z,closed,medium
+DEMO-VAT-013,How do I download VAT tax invoice PDF with company EIN,Billing,2026-10-25T13:00:00.000Z,open,medium
+DEMO-VAT-014,Need VAT invoice PDF download for quarterly tax receipt,Billing,2026-10-26T14:00:00.000Z,open,medium
+DEMO-VAT-015,Adding EU VAT number to monthly billing invoice PDF,Billing,2026-10-27T15:00:00.000Z,closed,medium
+DEMO-WHK-001,Webhook endpoint returning 429 API rate limit errors,API,2026-10-28T11:00:00.000Z,open,high
+DEMO-WHK-002,How to handle 429 rate limit retry headers in webhook API,API,2026-10-29T12:00:00.000Z,open,high
+DEMO-WHK-003,API webhook payload throttled with 429 status code,API,2026-10-30T13:00:00.000Z,closed,high
+DEMO-WHK-004,Webhook exponential backoff retry policy for 429 rate limit,API,2026-10-31T14:00:00.000Z,open,high
+DEMO-WHK-005,Webhook endpoint returning 429 API rate limit errors,API,2026-11-01T15:00:00.000Z,open,high
+DEMO-WHK-006,How to handle 429 rate limit retry headers in webhook API,API,2026-11-02T16:00:00.000Z,closed,high
+DEMO-WHK-007,API webhook payload throttled with 429 status code,API,2026-11-03T17:00:00.000Z,open,high
+DEMO-WHK-008,Webhook exponential backoff retry policy for 429 rate limit,API,2026-11-04T18:00:00.000Z,open,high
+DEMO-WHK-009,Webhook endpoint returning 429 API rate limit errors,API,2026-11-05T19:00:00.000Z,closed,high
+DEMO-WHK-010,How to handle 429 rate limit retry headers in webhook API,API,2026-11-06T10:00:00.000Z,open,high
+DEMO-WHK-011,API webhook payload throttled with 429 status code,API,2026-11-07T11:00:00.000Z,open,high
+DEMO-WHK-012,Webhook exponential backoff retry policy for 429 rate limit,API,2026-11-08T12:00:00.000Z,closed,high
+DEMO-WHK-013,Webhook endpoint returning 429 API rate limit errors,API,2026-11-09T13:00:00.000Z,open,high
+DEMO-WHK-014,How to handle 429 rate limit retry headers in webhook API,API,2026-11-10T14:00:00.000Z,open,high
+DEMO-WHK-015,API webhook payload throttled with 429 status code,API,2026-11-11T15:00:00.000Z,closed,high
+DEMO-WHK-016,Webhook exponential backoff retry policy for 429 rate limit,API,2026-10-15T16:00:00.000Z,open,high
+DEMO-WHK-017,Webhook endpoint returning 429 API rate limit errors,API,2026-10-16T17:00:00.000Z,open,high
+DEMO-WHK-018,How to handle 429 rate limit retry headers in webhook API,API,2026-10-17T18:00:00.000Z,closed,high
+DEMO-SSO-001,How to rotate SAML SSO certificate without downtime,Security,2026-10-18T11:00:00.000Z,open,medium
+DEMO-SSO-002,SAML SSO login failing after identity provider cert update,Security,2026-10-19T12:00:00.000Z,open,medium
+DEMO-SSO-003,Configuring Okta SAML SSO metadata XML,Security,2026-10-20T13:00:00.000Z,closed,medium
+DEMO-SSO-004,How to rotate SAML SSO certificate without downtime,Security,2026-10-21T14:00:00.000Z,open,medium
+DEMO-SSO-005,SAML SSO login failing after identity provider cert update,Security,2026-10-22T15:00:00.000Z,open,medium
+DEMO-SSO-006,Configuring Okta SAML SSO metadata XML,Security,2026-10-23T16:00:00.000Z,closed,medium
+DEMO-SSO-007,How to rotate SAML SSO certificate without downtime,Security,2026-10-24T17:00:00.000Z,open,medium
+DEMO-SSO-008,SAML SSO login failing after identity provider cert update,Security,2026-10-25T18:00:00.000Z,open,medium
+DEMO-SSO-009,Configuring Okta SAML SSO metadata XML,Security,2026-10-26T19:00:00.000Z,closed,medium
+DEMO-SSO-010,How to rotate SAML SSO certificate without downtime,Security,2026-10-27T10:00:00.000Z,open,medium
+DEMO-SSO-011,SAML SSO login failing after identity provider cert update,Security,2026-10-28T11:00:00.000Z,open,medium
+DEMO-MOB-001,Mobile iOS app crashing when opening push notification,Mobile,2026-10-29T11:00:00.000Z,open,high
+DEMO-MOB-002,Android mobile app freezes after push notification tap,Mobile,2026-10-30T12:00:00.000Z,open,high
+DEMO-MOB-003,App crash on iOS push notification deep link,Mobile,2026-10-31T13:00:00.000Z,closed,high
+DEMO-MOB-004,Mobile iOS app crashing when opening push notification,Mobile,2026-11-01T14:00:00.000Z,open,high
+DEMO-MOB-005,Android mobile app freezes after push notification tap,Mobile,2026-11-02T15:00:00.000Z,open,high
+DEMO-MOB-006,App crash on iOS push notification deep link,Mobile,2026-11-03T16:00:00.000Z,closed,high
+DEMO-MOB-007,Mobile iOS app crashing when opening push notification,Mobile,2026-11-04T17:00:00.000Z,open,high
+DEMO-MOB-008,Android mobile app freezes after push notification tap,Mobile,2026-11-05T18:00:00.000Z,open,high
+DEMO-MOB-009,App crash on iOS push notification deep link,Mobile,2026-11-06T19:00:00.000Z,closed,high
+DEMO-MOB-010,Mobile iOS app crashing when opening push notification,Mobile,2026-11-07T10:00:00.000Z,open,high
+DEMO-MOB-011,Android mobile app freezes after push notification tap,Mobile,2026-11-08T11:00:00.000Z,open,high
+DEMO-MOB-012,App crash on iOS push notification deep link,Mobile,2026-11-09T12:00:00.000Z,closed,high
+DEMO-EXP-001,Export CSV analytics report with custom date filters,Reporting,2026-11-10T11:00:00.000Z,open,medium
+DEMO-EXP-002,Scheduled CSV report download timing out on large workspace,Reporting,2026-11-11T12:00:00.000Z,open,medium
+DEMO-EXP-003,How to export audit report CSV for compliance review,Reporting,2026-10-15T13:00:00.000Z,closed,medium
+DEMO-EXP-004,Export CSV analytics report with custom date filters,Reporting,2026-10-16T14:00:00.000Z,open,medium
+DEMO-EXP-005,Scheduled CSV report download timing out on large workspace,Reporting,2026-10-17T15:00:00.000Z,open,medium
+DEMO-EXP-006,How to export audit report CSV for compliance review,Reporting,2026-10-18T16:00:00.000Z,closed,medium
+DEMO-EXP-007,Export CSV analytics report with custom date filters,Reporting,2026-10-19T17:00:00.000Z,open,medium
+DEMO-EXP-008,Scheduled CSV report download timing out on large workspace,Reporting,2026-10-20T18:00:00.000Z,open,medium
+DEMO-EXP-009,How to export audit report CSV for compliance review,Reporting,2026-10-21T19:00:00.000Z,closed,medium
+DEMO-EXP-010,Export CSV analytics report with custom date filters,Reporting,2026-10-22T10:00:00.000Z,open,medium
+DEMO-RBAC-001,How to invite team member and assign reviewer role permissions,Workspace,2026-10-23T11:00:00.000Z,open,medium
+DEMO-RBAC-002,Change workspace admin role permissions for existing member,Workspace,2026-10-24T12:00:00.000Z,open,medium
+DEMO-RBAC-003,Seat limit reached when inviting new workspace member,Workspace,2026-10-25T13:00:00.000Z,closed,medium
+DEMO-RBAC-004,How to invite team member and assign reviewer role permissions,Workspace,2026-10-26T14:00:00.000Z,open,medium
+DEMO-RBAC-005,Change workspace admin role permissions for existing member,Workspace,2026-10-27T15:00:00.000Z,open,medium
+DEMO-RBAC-006,Seat limit reached when inviting new workspace member,Workspace,2026-10-28T16:00:00.000Z,closed,medium
+DEMO-RBAC-007,How to invite team member and assign reviewer role permissions,Workspace,2026-10-29T17:00:00.000Z,open,medium
+DEMO-RBAC-008,Change workspace admin role permissions for existing member,Workspace,2026-10-30T18:00:00.000Z,open,medium
+DEMO-RBAC-009,Seat limit reached when inviting new workspace member,Workspace,2026-10-31T19:00:00.000Z,closed,medium
+DEMO-RBAC-010,How to invite team member and assign reviewer role permissions,Workspace,2026-11-01T10:00:00.000Z,open,medium
+DEMO-GDPR-001,Automated GDPR user data deletion API endpoint,Privacy,2026-11-02T11:00:00.000Z,open,medium
+DEMO-GDPR-002,Please delete data for demo.user@example.test or call +1-555-019-2834,Privacy,2026-11-03T12:00:00.000Z,open,medium
+DEMO-GDPR-003,Data retention policy for anonymized support records,Privacy,2026-11-04T13:00:00.000Z,closed,medium
+DEMO-GDPR-004,Export user profile data for GDPR compliance request,Privacy,2026-11-05T14:00:00.000Z,open,medium
+DEMO-GDPR-005,Automated GDPR user data deletion API endpoint,Privacy,2026-11-06T15:00:00.000Z,open,medium
+DEMO-GDPR-006,Please delete data for demo.user@example.test or call +1-555-019-2834,Privacy,2026-11-07T16:00:00.000Z,closed,medium
+DEMO-GDPR-007,Data retention policy for anonymized support records,Privacy,2026-11-08T17:00:00.000Z,open,medium
+DEMO-GDPR-008,Export user profile data for GDPR compliance request,Privacy,2026-11-09T18:00:00.000Z,open,medium
